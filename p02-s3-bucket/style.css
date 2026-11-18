@@ -1,0 +1,310 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf3;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Website navigation bar */
+header {
+    background-color: #713f26;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #ffd6a0;
+}
+
+/* Home page hero section */
+.hero {
+    background-color: #f4dfc5;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #713f26;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-visual {
+    font-size: 130px;
+}
+
+/* Reusable buttons */
+.btn {
+    display: inline-block;
+    background-color: #b76532;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #713f26;
+}
+
+/* General section styling */
+.section {
+    padding: 55px 8%;
+}
+
+.section h2 {
+    text-align: center;
+    color: #713f26;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Product card layout */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f0dfce;
+}
+
+.product-card h3 {
+    color: #713f26;
+    margin: 12px 0;
+}
+
+.product-card p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+.product-card strong {
+    color: #b76532;
+    font-size: 19px;
+}
+
+.product-emoji {
+    font-size: 65px;
+    background-color: #fff1df;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.center {
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* Store benefits section */
+.benefits {
+    background-color: #f4dfc5;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.benefits h3 {
+    color: #713f26;
+    margin-bottom: 10px;
+}
+
+/* Internal page headings */
+.page-heading {
+    background-color: #f4dfc5;
+    padding: 55px 10%;
+    text-align: center;
+}
+
+.page-heading h1 {
+    color: #713f26;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+/* Contact information cards */
+.contact-section {
+    padding: 50px 10%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #b76532;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.contact-card h2 {
+    color: #713f26;
+    margin-bottom: 15px;
+}
+
+/* Error page styling */
+.error-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.error-icon {
+    font-size: 90px;
+}
+
+.error-section h1 {
+    color: #713f26;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.error-section h2 {
+    color: #b76532;
+    margin-bottom: 15px;
+}
+
+.error-section p {
+    margin-bottom: 25px;
+}
+
+/* Website footer */
+footer {
+    background-color: #713f26;
+    color: white;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+footer div {
+    margin-top: 10px;
+}
+
+footer a {
+    color: #ffd6a0;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* Mobile-friendly responsive layout */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-visual {
+        font-size: 90px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Smaller mobile screens */
+@media (max-width: 480px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .section {
+        padding: 40px 6%;
+    }
+}

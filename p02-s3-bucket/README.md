@@ -1,0 +1,1 @@
+The CLI method copies the good version on top and keeps the bad one as history, while this method deletes the bad version for good. Both are valid ways to undo, and real teams pick based on whether they need the history.
